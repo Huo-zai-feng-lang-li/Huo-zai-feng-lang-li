@@ -115,7 +115,7 @@
 
 <!-- START_SECTION:blog -->
 
-- <a href='https://zhang-kun8888.gitee.io/website-zhangkun---project/home.html' target='_blank'>【
+- <a href='https://blog.csdn.net/m0_57904695?type=blog' target='_blank'>【
   关于个人独立博客，我的折腾和思考】</a> - 2023-12-09
 - <a href='https://blog.csdn.net/m0_57904695/article/details/128318224?spm=1001.2014.3001.5502' target='_blank'>【
   提高代码可读性】—— 手握多个代码优化技巧、细数哪些惊艳一时的策略</a> -
